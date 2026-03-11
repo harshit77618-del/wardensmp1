@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Warden SMP Shop</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+<style>
+body{
+background:#020617;
+color:white;
+overflow-x:hidden;
+}
+
+.mc-font{
+font-family:'Press Start 2P', cursive;
+}
+
+.hero{
+background:linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.9)),url("https://images.unsplash.com/photo-1605902711622-cfb43c4437d1?q=80&w=2070");
+background-size:cover;
+background-position:center;
+}
+
+.glow-btn{
+background:#06b6d4;
+transition:all .25s;
+}
+
+.glow-btn:hover{
+transform:scale(1.05);
+box-shadow:0 0 20px #22d3ee;
+}
+
+.rank-card{
+background:#0f172a;
+border:1px solid #0ea5e9;
+transition:all .35s ease;
+}
+
+.rank-card:hover{
+transform:translateY(-12px) scale(1.05);
+box-shadow:0 0 35px #22d3ee;
+}
+
+.item-icons img{
+width:32px;
+height:32px;
+}
+
+.particle{
+position:fixed;
+width:3px;
+height:3px;
+background:#22d3ee;
+animation:float 10s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(100vh);opacity:0}
+50%{opacity:1}
+100%{transform:translateY(-10vh);opacity:0}
+}
+
+</style>
+</head>
+
+<body>
+
+<script>
+for(let i=0;i<40;i++){
+let p=document.createElement('div')
+p.className='particle'
+p.style.left=Math.random()*100+'vw'
+p.style.animationDuration=5+Math.random()*10+'s'
+document.body.appendChild(p)
+}
+</script>
+
+<header class="bg-black/70 backdrop-blur sticky top-0 z-50 border-b border-cyan-500">
+<div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+
+<div class="flex items-center gap-3">
+<img src="logo.png" class="w-12 h-12 rounded-full border border-cyan-400">
+<div>
+<h1 class="mc-font text-cyan-400 text-sm">WARDEN SMP</h1>
+<p class="text-xs text-gray-400">Shivank Gamer's Server</p>
+</div>
+</div>
+
+<nav class="space-x-6 text-sm">
+<a href="#home" class="hover:text-cyan-400">Home</a>
+<a href="#ranks" class="hover:text-cyan-400">Ranks</a>
+<a href="#discord" class="hover:text-cyan-400">Discord</a>
+<a href="#youtube" class="hover:text-cyan-400">YouTube</a>
+<a href="#about" class="hover:text-cyan-400">About</a>
+</nav>
+
+</div>
+</header>
+
+<section id="home" class="hero text-center py-36">
+
+<h2 class="mc-font text-3xl text-cyan-400 mb-8">WELCOME TO WARDEN SMP</h2>
+
+<p class="text-gray-300 max-w-xl mx-auto mb-8">
+Buy powerful ranks and kits to dominate the survival world.
+</p>
+
+<div class="flex justify-center gap-4 flex-wrap">
+<a href="#ranks" class="glow-btn px-6 py-3 rounded">View Ranks</a>
+<a href="https://discord.gg/NTeej4ZGt9" class="bg-indigo-600 px-6 py-3 rounded">Join Discord</a>
+</div>
+
+<div class="mt-10 text-cyan-400 text-sm">
+Server IP: wardensmp.hostzy.xyz:25593
+</div>
+
+<div id="server-status" class="mt-4 text-green-400 text-sm">Checking server...</div>
+
+</section>
+
+<section id="ranks" class="py-24 max-w-7xl mx-auto px-6">
+
+<h2 class="mc-font text-2xl text-center text-cyan-400 mb-16">SERVER RANKS</h2>
+
+<div class="grid md:grid-cols-3 lg:grid-cols-4 gap-10">
+
+<div class="rank-card p-6 rounded-xl text-center">
+<div class="flex justify-center gap-2 mb-3">
+<img src="https://i.pinimg.com/236x/10/0d/d5/100dd5bae19708177959763d81907ab9.jpg" width="30">
+<img src="https://minecraft.wiki/images/Netherite_Chestplate.png" width="30">
+<img src="https://minecraft.wiki/images/Netherite_Leggings.png" width="30">
+<img src="https://minecraft.wiki/images/Netherite_Boots.png" width="30">
+</div>
+<h3 class="text-yellow-400 text-lg">Elite ₹99</h3>
+<div class="item-icons flex justify-center gap-2 my-3">
+<img src="https://minecraft.wiki/images/Netherite_Sword.png">
+<img src="https://minecraft.wiki/images/Bow.png">
+<img src="https://minecraft.wiki/images/Cooked_Beef.png">
+</div>
+<p class="text-sm">100k money • Basic enchant gear</p>
+<a href="https://discord.gg/NTeej4ZGt9" class="block glow-btn mt-4 py-2 rounded">Buy Rank</a>
+</div>
+
+<div class="rank-card p-6 rounded-xl text-center">
+<img src="https://minecraft.wiki/images/Netherite_Chestplate.png" class="mx-auto w-20 mb-4">
+<h3 class="text-pink-400 text-lg">Maxxed ₹149</h3>
+<div class="item-icons flex justify-center gap-2 my-3">
+<img src="https://minecraft.wiki/images/Crossbow.png">
+<img src="https://minecraft.wiki/images/Trident.png">
+<img src="https://minecraft.wiki/images/Cooked_Beef.png">
+</div>
+<p class="text-sm">250k money • Max enchant gear</p>
+<a href="https://discord.gg/NTeej4ZGt9" class="block glow-btn mt-4 py-2 rounded">Buy Rank</a>
+</div>
+
+<div class="rank-card p-6 rounded-xl text-center">
+<img src="https://minecraft.wiki/images/Netherite_Chestplate.png" class="mx-auto w-20 mb-4">
+<h3 class="text-red-400 text-lg">OP ₹199</h3>
+<div class="item-icons flex justify-center gap-2 my-3">
+<img src="https://minecraft.wiki/images/Totem_of_Undying.png">
+<img src="https://minecraft.wiki/images/Golden_Apple.png">
+</div>
+<p class="text-sm">500k money • Level 6 enchants</p>
+<a href="https://discord.gg/NTeej4ZGt9" class="block glow-btn mt-4 py-2 rounded">Buy Rank</a>
+</div>
+
+<div class="rank-card p-6 rounded-xl text-center">
+<img src="https://minecraft.wiki/images/Netherite_Chestplate.png" class="mx-auto w-20 mb-4">
+<h3 class="text-yellow-300 text-lg">Gold ₹249</h3>
+<div class="item-icons flex justify-center gap-2 my-3">
+<img src="https://minecraft.wiki/images/Mace.png">
+<img src="https://minecraft.wiki/images/Enchanted_Golden_Apple.png">
+<img src="https://minecraft.wiki/images/Potion.png">
+</div>
+<p class="text-sm">1M money • Level 8 enchants</p>
+<a href="https://discord.gg/NTeej4ZGt9" class="block glow-btn mt-4 py-2 rounded">Buy Rank</a>
+</div>
+
+<div class="rank-card p-6 rounded-xl text-center">
+<img src="https://minecraft.wiki/images/Netherite_Chestplate.png" class="mx-auto w-20 mb-4">
+<h3 class="text-blue-400 text-lg">Diamond ₹349</h3>
+<div class="item-icons flex justify-center gap-2 my-3">
+<img src="https://minecraft.wiki/images/Trident.png">
+<img src="https://minecraft.wiki/images/Totem_of_Undying.png">
+</div>
+<p class="text-sm">2M money • Level 10 enchants</p>
+<a href="https://discord.gg/NTeej4ZGt9" class="block glow-btn mt-4 py-2 rounded">Buy Rank</a>
+</div>
+
+<div class="rank-card p-6 rounded-xl text-center">
+<img src="https://minecraft.wiki/images/Netherite_Chestplate.png" class="mx-auto w-20 mb-4">
+<h3 class="text-gray-300 text-lg">Netherite ₹499</h3>
+<div class="item-icons flex justify-center gap-2 my-3">
+<img src="https://minecraft.wiki/images/Mace.png">
+<img src="https://minecraft.wiki/images/Totem_of_Undying.png">
+</div>
+<p class="text-sm">3M money • Level 13 enchants</p>
+<a href="https://discord.gg/NTeej4ZGt9" class="block glow-btn mt-4 py-2 rounded">Buy Rank</a>
+</div>
+
+<div class="rank-card p-6 rounded-xl text-center">
+<img src="https://minecraft.wiki/images/Netherite_Chestplate.png" class="mx-auto w-20 mb-4">
+<h3 class="text-gray-400 text-lg">Bedrock ₹599</h3>
+<div class="item-icons flex justify-center gap-2 my-3">
+<img src="https://minecraft.wiki/images/Totem_of_Undying.png">
+<img src="https://minecraft.wiki/images/Enchanted_Golden_Apple.png">
+</div>
+<p class="text-sm">4M money • Level 15 enchants</p>
+<a href="https://discord.gg/NTeej4ZGt9" class="block glow-btn mt-4 py-2 rounded">Buy Rank</a>
+</div>
+
+<div class="rank-card p-6 rounded-xl text-center">
+<img src="https://minecraft.wiki/images/Netherite_Chestplate.png" class="mx-auto w-20 mb-4">
+<h3 class="text-green-400 text-lg">Ender ₹699</h3>
+<div class="item-icons flex justify-center gap-2 my-3">
+<img src="https://minecraft.wiki/images/Trident.png">
+<img src="https://minecraft.wiki/images/Mace.png">
+</div>
+<p class="text-sm">5M money • Level 17 enchants</p>
+<a href="https://discord.gg/NTeej4ZGt9" class="block glow-btn mt-4 py-2 rounded">Buy Rank</a>
+</div>
+
+<div class="rank-card p-6 rounded-xl text-center">
+<img src="https://minecraft.wiki/images/Netherite_Chestplate.png" class="mx-auto w-20 mb-4">
+<h3 class="text-cyan-400 text-lg">Warden ₹799</h3>
+<div class="item-icons flex justify-center gap-2 my-3">
+<img src="https://minecraft.wiki/images/Mace.png">
+<img src="https://minecraft.wiki/images/Enchanted_Golden_Apple.png">
+<img src="https://minecraft.wiki/images/Totem_of_Undying.png">
+</div>
+<p class="text-sm">6M money • Level 20 enchants</p>
+<a href="https://discord.gg/NTeej4ZGt9" class="block glow-btn mt-4 py-2 rounded">Buy Rank</a>
+</div>
+
+</div>
+
+</section>
+
+<section id="discord" class="py-20 text-center">
+<h2 class="mc-font text-2xl text-cyan-400 mb-6">Join Our Discord</h2>
+<p class="text-gray-300 mb-6">Purchase ranks or get support through our Discord server.</p>
+<a href="https://discord.gg/NTeej4ZGt9" class="glow-btn px-8 py-4 rounded">JOIN DISCORD</a>
+</section>
+
+<section id="youtube" class="py-20 text-center bg-black/40">
+<h2 class="mc-font text-2xl text-cyan-400 mb-10">Watch Shivank Gamer</h2>
+<iframe width="560" height="315" src="https://www.youtube.com/embed?listType=user_uploads&list=shivank_gamer" allowfullscreen></iframe>
+<div class="mt-6">
+<a href="https://youtube.com/@shivank_gamer?si=r1zWzBAH-FrWgINf" class="bg-red-600 px-6 py-3 rounded">Visit Channel</a>
+</div>
+</section>
+
+<section id="about" class="py-20 text-center max-w-3xl mx-auto">
+<h2 class="mc-font text-2xl text-cyan-400 mb-6">About Warden SMP</h2>
+<p class="text-gray-300">Warden SMP is a survival multiplayer Minecraft server owned by Shivank Gamer. Purchase ranks to unlock exclusive kits, powerful gear and gameplay advantages.</p>
+</section>
+
+<footer class="text-center py-12 bg-black mt-10 border-t border-cyan-500">
+<p class="text-gray-400">© 2026 Warden SMP</p>
+<p class="text-gray-400">Owned by Shivank Gamer</p>
+
+<div class="mt-6 text-sm text-yellow-400 space-y-1">
+<p>⚠ Can be claimed only once</p>
+<p>⚠ If lost after delivery not our fault</p>
+<p>⚠ Full Payment First</p>
+<p>⚠ No Refund</p>
+</div>
+
+<div class="mt-8 text-cyan-400">
+<p>Website designed & developed by DrComputer</p>
+<p class="text-gray-400 text-sm">Discord: @drcomputer7761</p>
+<p class="text-gray-400 text-sm">Instagram: @draxx.01_</p>
+</div>
+
+</footer>
+
+<script>
+fetch("https://api.mcsrvstat.us/2/wardensmp.hostzy.xyz:25593")
+.then(res=>res.json())
+.then(data=>{
+if(data.online){
+document.getElementById("server-status").innerHTML="🟢 Server Online • Players: "+data.players.online
+}else{
+document.getElementById("server-status").innerHTML="🔴 Server Offline"
+}
+})
+</script>
+
+</body>
+</html>
